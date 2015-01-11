@@ -104,3 +104,10 @@ Validation groups require that your pages inherit from ModelPage. Long story sho
 ## Demo Project
 
 Download the source and take a look at the demo website for a full example.
+
+# Contribution Guidelines
+
+- Create Work Items for any bugs or feature request before committing changes.
+- Make sure all unit tests pass before committing a change. This means all existing tests and new tests specific to the change.
+- Make sure to include the Work Item number when committing changes.
+- If applicable, include a sample page in the demo project that demonstrates the new or changed behavior.
